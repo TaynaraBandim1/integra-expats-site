@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos - Integra Expats</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="icons/favicon.png.png">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Integra Expats</div>
+        <ul class="nav-links">
+            <li><a href="index.html"><img src="icons/home.svg.png" alt="Home" class="icon"> Home</a></li>
+            <li><a href="about.html"><img src="icons/about.svg.png" alt="Sobre" class="icon"> Sobre</a></li>
+            <li><a href="events.html"><img src="icons/events.svg.png" alt="Eventos" class="icon"> Eventos</a></li>
+            <li><a href="resources.html"><img src="icons/resources.svg.png" alt="Recursos" class="icon"> Recursos</a></li>
+            <li><a href="contact.html"><img src="icons/contact.svg.png" alt="Contato" class="icon"> Contato</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">&#9776;</div>
+    </nav>
+</header>
+
+<main>
+    <!-- Hero da Página Eventos -->
+    <section class="hero" style="background-image: url('img/events.jpg');">
+        <div class="hero-text">
+            <h1>Eventos e Meetups</h1>
+            <p>Participe de atividades e encontros para integrar-se à comunidade.</p>
+            <h2>Próximos Eventos</h2>
+        </div>
+    </section>
+
+    <!-- Seção de Eventos -->
+    <section class="events-section">
+        <div class="events-grid">
+            <!-- Card 1 -->
+            <div class="flip-card">
+                <div class="flip-inner" id="flip1">
+                    <div class="flip-front event-card">
+                        <img src="img/events1.jpg.jpg" alt="Meetup de Boas-Vindas" class="event-img">
+                        <div class="event-info">
+                            <h3>Meetup de Boas-Vindas</h3>
+                            <p>Data: 25/11/2025 | Local: Café Central</p>
+                            <button class="btn" onclick="flipCard('flip1')">Mais Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="flip-back event-card">
+                        <h3>Detalhes do Evento</h3>
+                        <p>Um encontro especial para dar boas-vindas a recém-chegados. Ótima oportunidade para networking e amizades.</p>
+                        <p><strong>Horário:</strong> 18h30</p>
+                        <button class="btn" onclick="flipCard('flip1')">Voltar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flip-card">
+                <div class="flip-inner" id="flip2">
+                    <div class="flip-front event-card">
+                        <img src="img/events2.jpg.jpg" alt="Workshop Cultural" class="event-img">
+                        <div class="event-info">
+                            <h3>Workshop Cultural</h3>
+                            <p>Data: 02/12/2025 | Local: Biblioteca Municipal</p>
+                            <button class="btn" onclick="flipCard('flip2')">Mais Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="flip-back event-card">
+                        <h3>Sobre o Workshop</h3>
+                        <p>Atividade com foco em costumes suíços, comportamento social e etiqueta em Genebra.</p>
+                        <p><strong>Duração:</strong> 2h</p>
+                        <button class="btn" onclick="flipCard('flip2')">Voltar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <p>© 2025 Integra Expats - Genebra</p>
+        <div class="socials">
+            <a href="#"><img src="icons/facebook.png.png" alt="Facebook" class="social-icon"></a>
+            <a href="#"><img src="icons/twitter.png.png" alt="Twitter" class="social-icon"></a>
+            <a href="#"><img src="icons/instagram.png.png" alt="Instagram" class="social-icon"></a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

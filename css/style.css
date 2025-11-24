@@ -1,0 +1,731 @@
+/* ======== ESTILOS GERAIS ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3 {
+    color: #1a3d7c;
+}
+
+/* ======== HEADER ======== */
+header {
+    background: #1a3d7c;
+    padding: 15px 0;
+    color: white;
+}
+
+nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    color: white;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #fce181;
+}
+
+.menu-toggle {
+    font-size: 28px;
+    display: none;
+    cursor: pointer;
+    color: white;
+}
+
+/* ======== ÍCONES ======== */
+.icon {
+    width: 25px;
+    height: 25px;
+    vertical-align: middle;
+}
+
+/* ======== HERO ======== */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(26, 61, 124, 0.6);
+}
+
+.hero .hero-text {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.btn {
+    margin-top: 20px;
+    display: inline-block;
+    background: #fce181;
+    color: #1a3d7c;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffe9a8;
+}
+
+/* ======== CARDS DE DESTAQUE ======== */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 60px 20px;
+}
+
+.feature {
+    background: white;
+    width: 30%;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-5px);
+}
+
+.feature-img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* ======== SEÇÃO "COMO PARTICIPAR" ======== */
+.participate {
+    width: 90%;
+    margin: auto;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.participate h2 {
+    margin-bottom: 40px;
+}
+
+.participate-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.participate-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    width: 30%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.participate-card:hover {
+    transform: translateY(-5px);
+}
+
+.participate-img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* ======== FOOTER ======== */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background: #1a3d7c;
+    color: white;
+    margin-top: 50px;
+}
+
+.footer-content {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.socials {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    width: 30px;
+    height: 30px;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media(max-width: 900px){
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature, .participate-card {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        background: #1a3d7c;
+        padding: 15px;
+        border-radius: 5px;
+        margin-top: 15px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links.mobile-active {
+        display: flex;
+    }
+}
+
+
+/* Ajuste específico para a imagem da página About */
+.about-img {
+    width: 100%;        /* ocupa todo o container */
+    max-width: 600px;   /* tamanho máximo que você quer */
+    height: auto;        /* mantém proporção */
+    display: block;      /* remove espaços extras em linha */
+    margin: 20px auto;   /* centraliza horizontalmente */
+    border-radius: 10px; /* opcional, deixa a borda arredondada */
+}
+
+/* Responsividade para telas menores */
+@media(max-width: 900px){
+    .about-img {
+        width: 90%;      /* ocupa 90% da tela em mobile */
+        max-width: 100%; /* nunca ultrapassa o container */
+    }
+}
+
+
+.hero-text h2 {
+    color: #fff;          /* texto branco */
+    text-align: center;   /* centralizado */
+    font-size: 2rem;      /* tamanho do título */
+    margin-top: 20px;     /* espaço acima */
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7); /* sombra para destacar */
+}
+
+
+/* Centraliza apenas o texto e botão */
+.event-info {
+    text-align: center;
+    margin-top: 10px; /* espaçamento entre imagem e texto */
+}
+
+.event-info h3,
+.event-info p,
+.event-info .btn {
+    margin: 10px 0; /* espaçamento uniforme */
+}
+
+
+/* Responsividade para mobile */
+@media(max-width: 900px){
+    .resource-img {
+        width: 90%;      /* ocupa 90% da tela em mobile */
+        max-width: 100%; /* nunca ultrapassa o card */
+    }
+}
+
+/* ======== SEÇÃO DE RECURSOS MODERNA ======== */
+.resources {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.resources h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #1a3d7c;
+}
+
+.resources-intro {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
+.resource-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.resource-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.resource-info {
+    padding: 20px;
+}
+
+.resource-info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #0077cc;
+}
+
+.resource-info p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* Responsividade */
+@media(max-width: 900px){
+    .resources-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Centraliza o título do formulário */
+.contact-title {
+    text-align: center;
+    color: #1a3d7c;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+/* Adiciona sombra suave ao redor do formulário */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    padding: 30px;
+    text-align: left;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08); /* sombra leve e suave */
+}
+
+/* Mantemos os estilos internos do formulário */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #1a3d7c;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #1a3d7c;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form .btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-color: #fce181;
+    color: #1a3d7c;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form .btn:hover {
+    background-color: #ffe9a8;
+}
+
+/* Responsividade */
+@media(max-width: 900px){
+    .contact-form {
+        width: 90%;
+    }
+}
+
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+.event-info {
+    padding: 15px 20px;
+}
+
+.event-info h3 {
+    margin: 10px 0;
+    color: #0077cc;
+}
+
+.event-info p {
+    margin: 5px 0 15px 0;
+    color: #555;
+}
+
+.event-info .btn {
+    width: 100%;
+    padding: 12px 0;
+}
+
+
+/* ======== SEÇÃO SOBRE MODERNA ======== */
+.about {
+    padding: 60px 20px;
+    background-color: #f5f7fa;
+}
+
+.about-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.about-text h2 {
+    color: #1a3d7c;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.about-text p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.about-text ul {
+    list-style: disc inside;
+    margin-bottom: 25px;
+    padding-left: 15px;
+    color: #555;
+    font-size: 1.05rem;
+}
+
+.about-text ul.values-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.about-text ul.values-list li {
+    background-color: #e1e7f5;
+    color: #1a3d7c;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* Responsividade */
+@media(max-width: 900px){
+    .about-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-image img {
+        max-width: 90%;
+        margin-top: 30px;
+    }
+}
+
+/* ======== GRID DOS EVENTOS ======== */
+.events-section {
+    padding: 40px 0;
+}
+
+.events-grid {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Cards iguais */
+.event-card {
+    width: 330px;
+    height: 420px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    text-align: center;
+}
+
+/* ======== FLIP CARD ======== */
+.flip-card {
+    width: 330px;
+    height: 420px;
+    perspective: 1000px;
+}
+
+.flip-inner {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease;
+    transform-style: preserve-3d;
+    position: relative;
+}
+
+.flip-front, .flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.flip-back {
+    transform: rotateY(180deg);
+}
+
+.flip-inner.flipped {
+    transform: rotateY(180deg);
+}
+
+/* ======== SEÇÃO DE EVENTOS (EXCLUSIVO) ======== */
+.events-section {
+    padding: 40px 0;
+}
+
+.events-grid {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Flip-card apenas dentro da grid de eventos */
+.events-grid .flip-card {
+    width: 330px;
+    height: 420px;
+    perspective: 1000px;
+}
+
+.events-grid .flip-inner {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease;
+    transform-style: preserve-3d;
+    position: relative;
+}
+
+.events-grid .flip-front,
+.events-grid .flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.events-grid .flip-back {
+    transform: rotateY(180deg);
+}
+
+.events-grid .flip-inner.flipped {
+    transform: rotateY(180deg);
+}
+
+/* Imagem do card de evento */
+.events-grid .flip-front img.event-img {
+    width: 100%;
+    height: 200px;  /* aumenta espaço */
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Info do evento */
+.events-grid .event-info {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.events-grid .event-info h3 {
+    margin: 10px 0;
+    color: #0077cc;
+}
+
+.events-grid .event-info p {
+    margin: 5px 0 15px 0;
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.events-grid .event-info .btn {
+    width: 100%;
+    padding: 12px 0;
+    display: block;
+}
+
+/* Hover suave */
+.events-grid .flip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* RESPONSIVIDADE PARA MOBILE */
+@media(max-width: 900px){
+    .events-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .events-grid .flip-card {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+}
